@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /mentor-dashboard
+Disallow: /checkout
+Disallow: /booking-confirmation
+Disallow: /reset-password
+Disallow: /verify-email
+Disallow: /api
+
+Sitemap: https://mentor.greenarmor.academy/sitemap.xml

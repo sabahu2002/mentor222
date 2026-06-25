@@ -1,0 +1,158 @@
+[
+  {
+    "helper": "yM",
+    "endpoint": "/checkout/session/${encodeURIComponent(e)}"
+  },
+  {
+    "helper": "nY",
+    "endpoint": "/admin/stats"
+  },
+  {
+    "helper": "vY",
+    "endpoint": "/admin/payments"
+  },
+  {
+    "helper": "FY",
+    "endpoint": "/admin/activity-logs"
+  },
+  {
+    "helper": "_s",
+    "endpoint": "/mentor/payment-settings"
+  },
+  {
+    "helper": "_s",
+    "endpoint": "/mentor/availability"
+  },
+  {
+    "helper": "bs",
+    "endpoint": "/users/me"
+  },
+  {
+    "helper": "bs",
+    "endpoint": "/users/google-auth"
+  },
+  {
+    "helper": "bs",
+    "endpoint": "/users/login"
+  },
+  {
+    "helper": "bs",
+    "endpoint": "/users/register"
+  },
+  {
+    "helper": "Mi",
+    "endpoint": "/sessions"
+  },
+  {
+    "helper": "Mi",
+    "endpoint": "/sessions/${encodeURIComponent(f)}"
+  },
+  {
+    "helper": "Mi",
+    "endpoint": "/sessions/${encodeURIComponent(f)}/cancel"
+  },
+  {
+    "helper": "Mi",
+    "endpoint": "/sessions/${encodeURIComponent(f)}/reschedule"
+  },
+  {
+    "helper": "Ii",
+    "endpoint": "/checkout/config"
+  },
+  {
+    "helper": "Ii",
+    "endpoint": "/checkout/session/${encodeURIComponent(e)}"
+  },
+  {
+    "helper": "Ii",
+    "endpoint": "/coupons/validate"
+  },
+  {
+    "helper": "Ii",
+    "endpoint": "/checkout/create-order"
+  },
+  {
+    "helper": "Ii",
+    "endpoint": "/checkout/capture-order"
+  },
+  {
+    "helper": "Zn",
+    "endpoint": "/admin/mentors"
+  },
+  {
+    "helper": "Zn",
+    "endpoint": "/admin/mentors/${N}"
+  },
+  {
+    "helper": "Zn",
+    "endpoint": "/admin/mentees"
+  },
+  {
+    "helper": "Zn",
+    "endpoint": "/admin/sessions"
+  },
+  {
+    "helper": "Zn",
+    "endpoint": "/admin/bookings"
+  },
+  {
+    "helper": "Zn",
+    "endpoint": "/sessions/${h.id}"
+  },
+  {
+    "helper": "bm",
+    "endpoint": "/admin/coupons"
+  },
+  {
+    "helper": "bm",
+    "endpoint": "/admin/coupons/${d.id}"
+  },
+  {
+    "helper": "Gi",
+    "endpoint": "/admin/mentor-earnings"
+  },
+  {
+    "helper": "Gi",
+    "endpoint": "/admin/mentor-settings"
+  },
+  {
+    "helper": "Gi",
+    "endpoint": "/admin/mentor-payment-accounts"
+  },
+  {
+    "helper": "Gi",
+    "endpoint": "/admin/mentor-settings/${v.id}"
+  },
+  {
+    "helper": "Gi",
+    "endpoint": "/admin/mentor-payouts"
+  },
+  {
+    "helper": "_2",
+    "endpoint": "/admin/mentor-applications"
+  },
+  {
+    "helper": "_2",
+    "endpoint": "/admin/mentor-applications/${x.id}"
+  },
+  {
+    "helper": "direct",
+    "endpoint": "/mentors?..."
+  },
+  {
+    "helper": "direct",
+    "endpoint": "/security/config"
+  },
+  {
+    "helper": "direct",
+    "endpoint": "/users/forgot-password"
+  },
+  {
+    "helper": "direct",
+    "endpoint": "/users/reset-password"
+  },
+  {
+    "helper": "direct",
+    "endpoint": "/users/verify-email"
+  }
+]
